@@ -70,7 +70,7 @@
 * #words(/telegram.) |
 
 **Вайп**
-* #words( mobile )
+* #words( mobile ) |
 * #words(/ hw / mobi / pr /) |
 
 **Частая хуета, но не платина:**
