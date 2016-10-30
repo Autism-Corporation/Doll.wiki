@@ -55,6 +55,7 @@
 
 **Платина:**
 * #words(desktop т) |
+* #words(desktop t) |
 * #words(десктоп т) |
 * #words(десктоп-т) |
 * #words(webm) |
