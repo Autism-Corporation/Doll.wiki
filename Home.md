@@ -110,11 +110,11 @@
 * #words(что за тайтл) |
 
 **Fn43**
-#rep(/ - /ig,-)
-#rep(/> /ig,>)
-#rep(/thead/ig,тред)
-#rep(/fap/ig,фап)
-#rep(/вебм|шебм|webm|цуиь|цунь|цуим|dt,v/ig,WebM)
+* #rep(/ - /ig,-)
+* #rep(/> /ig,>)
+* #rep(/thead/ig,тред)
+* #rep(/fap/ig,фап)
+* #rep(/вебм|шебм|webm|цуиь|цунь|цуим|dt,v/ig,WebM)
 
 **Oлень(и подобные)**
 * #ihash(196826207) |
