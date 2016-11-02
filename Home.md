@@ -114,7 +114,7 @@
 **Fn43**
 * `#rep(/ - /ig,-)`
 * `#rep(/> /ig,>)`
-* `#rep(/thead/тредж/ig,тред)`
+* `#rep(/thead|тредж|nhtl/ig,тред)`
 * `#rep(/fap/ig,фап)`
 * `#rep(/вебм|шебм|webm|цуиь|цунь|цуим|dt,v/ig,WebM)`
 * `#outrep(/ - /g, — )`
