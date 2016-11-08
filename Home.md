@@ -54,8 +54,10 @@
 * `#words(desktop т) |`
 * `#words(десктоп т) |`
 * `#words(десктоп-т) |`
-> * `#words(webm) |`
-> * `(#words(webm) & !#words(блядский )) |`
+Одно из двух выбирай
+* `#words(webm) |`
+* `(#words(webm) & !#words(блядский )) |`
+.
 * `#words(есть одна тян) |`
 * `#words(не еот) |`
 * `#words(фап тр) |`
