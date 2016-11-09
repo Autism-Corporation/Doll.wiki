@@ -110,7 +110,7 @@
 
 **Lx28**
 * `#words(я тян) |`
-((#words(ролл) | #words(roll)) & !(#words(трол) | #words(крол)))
+* `((#words(ролл) | #words(roll)) & !(#words(трол) | #words(крол)))|`
 
 
 **Fn43**
