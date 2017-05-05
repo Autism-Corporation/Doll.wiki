@@ -7,10 +7,10 @@
 #words(пидораха) |
 (#words(пидорахен) | #words(пидорашк)) |
 #words( рашка) |
-#words(русня) |
+#exp(/русн[яюие]/i) |
 (#words(хохл) | #words(хохол)) |
 #words(хрю ) |
-#words(ольг) |
+#words( ольг) |
 #words(рряя) |
 ```
 
@@ -57,15 +57,13 @@
 
 **Платина:**
 ```
-#words(desktop т) |
-#words(десктоп тред) |
-(#words(webm) |
+(#words(desktop т) | #words(десктоп т)) |
+#words(webm) |
 #words(есть одна тян) |
 #words(не еот) |
-#words(фап тред) |
-#words(фаптред) |
+#exp(/фап ?тред/i) |
 #words(грустнотред) |
-#words((добропочта) | #words(злопочта)) |
+(#words(добропочта) | #words(злопочта)) |
 ```
 
 ***
@@ -123,7 +121,7 @@
 ```
 (!#op & (#words(бамп) | #words(bump))) |
 (#op & #words(дабл) | #words(трипл))) |
-(!#op & (#words(ролл) | #words(roll))) |
+#exp(/[^a-zа-я](?:re|ре)?(?:roll|ролл)/i) |
 ```
 
 ***
