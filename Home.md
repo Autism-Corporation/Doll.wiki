@@ -112,7 +112,6 @@
 
 ***
 
-**_**
 * `(!#op & (#words(бамп) | #words(bump))) |`
 * `(#op & #words(дабл) | #words(трипл))) |`
 * `(!#op & (#words(ролл) | #words(roll))) |`
