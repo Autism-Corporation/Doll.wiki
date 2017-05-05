@@ -124,7 +124,7 @@
 
 ```
 (!#op & (#words(бамп) | #words(bump))) |
-(#op & #words(дабл) | #words(трипл))) |
+(#op & #words(дабл) | #words(трипл)) |
 #exp(/[^a-zа-я](?:re|ре)?(?:roll|ролл)/i) |
 ```
 
