@@ -27,7 +27,6 @@
 #words(анус себе) |
 #words(ты бы и собак) |
 (#words(кек) & !#words(кекс)) |
-#words(топчик) |
 (#words(дебик) | #words(довн)  | #words(деб ) | #words(дебеч)) |
 (#words(лолк) | #words(лалк)) |
 (#words(мда) | #words(мде) |
@@ -36,6 +35,7 @@
 #words(>бабах) |
 #words(азаза) |
 #words(найс) |
+#words( топ) |
 ```
 
 ***
