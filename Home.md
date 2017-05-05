@@ -29,7 +29,7 @@
 (#words(кек) & !#words(кекс)) |
 (#words(дебик) | #words(довн)  | #words( деб ) | #words(дебеч)) |
 (#words(лолк) | #words(лалк)) |
-(#words(мда) | #words(мде) |
+(#words(мда) | #words(мде)) |
 (#words(за щеку) | #words(за щёку)) |
 (#words(саси) | #words(сасай)) |
 #words(>бабах) |
