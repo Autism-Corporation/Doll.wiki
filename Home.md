@@ -26,7 +26,7 @@
 #words(анус себе) |
 #words(ты бы и собак) |
 (#words(кек) & !#words(кекс)) |
-(#words(дебик) | #words(довн)  | #words(деб ) | #words(дебеч)) |
+(#words(дебик) | #words(довн)  | #words( деб ) | #words(дебеч)) |
 (#words(лолк) | #words(лалк)) |
 (#words(мда) | #words(мде) |
 (#words(за щеку) | #words(за щёку)) |
