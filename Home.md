@@ -70,7 +70,7 @@
 (#words(добропочта) | #words(злопочта)) |
 #words(vocaroo.com) |
 #exp(/хуе ?тред/i) |
-(#op & #words(@)) |
+(#op & (#words(@) | #wipe(capslock))) |
 #exp(/рулетк[уиеао]/i) |
 ```
 
