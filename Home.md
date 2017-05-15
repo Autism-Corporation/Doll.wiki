@@ -147,7 +147,7 @@
  ```
 #rep(/ - /ig,-)
 #rep(/> /ig,>)
-#rep(/thead|тредж|nhtl/ig,тред)
+#rep(/thead|тредж|треад|nhtl/ig,тред)
 #rep(/afg/афз/fap/ig,фап)
 #rep(/вебм|шебм|цуиь|цунь|цуим|dt,v/ig,WebM)
 #rep(/девушка|шкура/ig,тян)
