@@ -145,7 +145,7 @@
 ```
 (!#op & (#words(бамп) | #words(bump)) & !#img & !#video) |
 (#op & #words(дабл) | #words(трипл)) |
-#exp(/[^a-zа-я](?:re|ре)?(?:roll|ролл)/i) |
+#exp(/[^a-zа-я](?:re|ре)?(?:roll|ролл)/i) 
 ```
 
 ***
